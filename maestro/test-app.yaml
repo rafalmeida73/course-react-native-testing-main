@@ -1,0 +1,8 @@
+appId: host.exp.Exponent
+---
+- tapOn: "Tab Two, tab, 2 of 2"
+- runFlow:
+    file: "subflows/load-products.yaml"
+- assertVisible: 
+    id: "product-item"
+    index: 2
