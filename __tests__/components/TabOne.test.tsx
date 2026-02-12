@@ -1,5 +1,5 @@
 import TabOneScreen from "@/app/(tabs)";
-import { render, screen } from "@testing-library/react-native";
+import { fireEvent, render, screen } from "@testing-library/react-native";
 
 describe("TabOneScreen", () => {
   it("should render correctly", () => {
@@ -24,5 +24,13 @@ describe("TabOneScreen", () => {
       render(<TabOneScreen />);
       const separator = screen.getByTestId("separator");
       expect(separator).toBeTruthy();
+  });
+
+    it("should the seact input", () => {
+      render(<TabOneScreen />);
+      const seach = "xablau";
+      fireEvent.changeText(screen.getByPlaceholderText("Search galaxies"), seach);
+      const searchedText = screen.getByText(`Searched for: ${seach}`);
+      expect(searchedText).toBeTruthy();
   });
 });
