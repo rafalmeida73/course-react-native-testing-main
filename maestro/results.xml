@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="iPhone 17 Pro - iOS 26.2 - FEE636CF-0944-4ED9-9E68-A65C537C27F9" tests="1" failures="0" time="4.0">
+    <testcase id="test-app" name="test-app" classname="test-app" time="4.0" status="SUCCESS">
+      <properties/>
+    </testcase>
+  </testsuite>
+</testsuites>
